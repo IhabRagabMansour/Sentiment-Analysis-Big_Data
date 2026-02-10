@@ -1,0 +1,5 @@
+data/*
+package-lock.json
+ProjectDescription.pdf
+venv.txt
+.env
